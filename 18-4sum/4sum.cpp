@@ -3,7 +3,7 @@ public:
     vector<vector<int>> fourSum(vector<int>& nums, int target) {
         vector<vector<int>> ans;
         int n = nums.size();
-        std::sort(nums.begin(), nums.end());
+        sort(nums.begin(), nums.end());
 
         for (int a = 0; a < n; a++) {
             if (a > 0 && nums[a] == nums[a - 1]) continue;
